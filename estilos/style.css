@@ -10,7 +10,7 @@ body {
 
 main {
     background-color: white;
-    width: 500px;
+    width: auto;
     margin: auto;
     padding: 10px;
     box-shadow: 3px 4px 5px black;
