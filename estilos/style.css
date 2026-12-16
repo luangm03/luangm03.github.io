@@ -7,11 +7,8 @@
 body {
     background-color: rgb(204, 157, 248);
 }
-h2.Js{
-    color: yellow;
-}
 h2 {
-    color: blueviolet;
+    color: rgb(63, 10, 112);
 }
 main {
     background-color: white;
