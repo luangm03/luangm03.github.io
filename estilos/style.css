@@ -7,7 +7,12 @@
 body {
     background-color: rgb(204, 157, 248);
 }
-
+h2.Js{
+    color: yellow;
+}
+h2 {
+    color: blueviolet;
+}
 main {
     background-color: white;
     width: 500px;
