@@ -7,9 +7,14 @@
 body {
     background-color: rgb(204, 157, 248);
 }
+h1 {
+    font-size: 2em;
+}
 h2 {
     color: rgb(63, 10, 112);
+    font-size: 1.5em;
 }
+
 main {
     background-color: white;
     width: 500px;
